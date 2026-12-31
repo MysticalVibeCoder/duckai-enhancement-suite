@@ -6,7 +6,6 @@ A collection of privacy-focused userscripts designed to declutter the interface 
 
 1. Install a userscript manager such as **Tampermonkey** or **Violentmonkey**.
 2. Install the `.user.js` files for the tools you wish to use from this repository.
-3. (Optional) Install `duckai-tools.user.css` for enhanced theme support.
 
 ## Available Tools
 
