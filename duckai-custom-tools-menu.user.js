@@ -44,7 +44,7 @@
     },
     {
       id: "text-chunker",
-      title: "Text Chunker",
+      title: "Text Splitter",
       description: "Split long text into chunks",
       selector: '[data-text-chunker="fake-button"]',
       icon:
